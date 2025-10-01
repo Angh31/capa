@@ -19,6 +19,6 @@ router.get('/products/sumatoria', productController.sumatoriaProducts);
 
 
 // Obtener productos por marca
-router.get('/marca/:id/products', productController.getProductsmarca);
+router.get('/products/marca/:id', productController.getProductsmarca);
 
 module.exports = router;
